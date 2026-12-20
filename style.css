@@ -6,7 +6,7 @@
 
 .left {
     position: absolute;
-    width: 100%;
+    width: auto;
     height: 100%;
     top: 0%;
     left: 0%;
@@ -14,7 +14,7 @@
 
 .right {
     position: absolute;
-    width: 100%;
+    width: auto;
     height: 100%;
     top: 0%;
     right: 0%;
@@ -22,39 +22,32 @@
 
 .photo1 {
     position: absolute;
-    top: 8%;
-    left: 18%;
+    top: 5%;
+    left: 21%;
     width: 17%;
-    height: 17%;
+    height: auto;
 }
 
 .photo2 {
     position: absolute;
     top: 40%;
-    left: 16%;
+    left: 19%;
     width: 17%;
-    height: 17%;
+    height: auto;
 }
 
 .photo3 {
     position: absolute;
     top: 73%;
-    left: 19%;
+    left: 22%;
     width: 17%;
-    height: 17%;
+    height: auto;
 }
 
 .food {
     position: absolute;
     width: 100%;
     height: auto;
-    opacity: 30%;
-}
-
-.people {
-    position: absolute;
-    width: 100%;
-    height: 100%;
     opacity: 30%;
 }
 
@@ -65,10 +58,17 @@
     opacity: 30%;
 }
 
+.people {
+    position: absolute;
+    width: 100%;
+    height: auto;
+    opacity: 30%;
+}
+
 .detail{
     position: absolute;
     width: 100%;
-    height: 100%;
+    height: auto;
 }
 
 .All{
@@ -89,13 +89,13 @@
 
 .largeimg{
     position: absolute;
-    left: 35vw;
-    top: 29vh;
+    left: 25vw;
+    top: 20vh;
     margin-bottom: 20px;
 }
 
 .largeimg img{
-    width: 50%;
+    width: 50vw;
     height: auto;
 }
 
@@ -131,4 +131,109 @@
     height: auto;
     cursor: pointer;
     opacity: 50%;
+}
+
+@media screen and (max-width: 900px) {
+    .left {
+        position: absolute;
+        width: 100%;
+        height: auto;
+        top: 0%;
+        left: 0%;
+    }
+    
+    .right {
+        position: absolute;
+        width: auto;
+        height: 45%;
+        top: 55vh;
+        right: 30vw;
+    }
+
+    .photo1 {
+        position: absolute;
+        top: 3%;
+        left: 32%;
+        width: 25%;
+        height: auto;
+    }
+    
+    .photo2 {
+        position: absolute;
+        top: 22%;
+        left: 29%;
+        width: 25%;
+        height: auto;
+    }
+    
+    .photo3 {
+        position: absolute;
+        top: 41%;
+        left: 32%;
+        width: 25%;
+        height: auto;
+    }
+
+    .food {
+        position: absolute;
+        width: 100%;
+        height: auto;
+        top: 60vh;
+        opacity: 30%;
+    }
+
+    .walk{
+        position: absolute;
+        width: 100%;
+        height: auto;
+        top: 60vh;
+        opacity: 30%;
+    }
+
+    .people {
+        position: absolute;
+        width: 100%;
+        height: auto;
+        top: 60vh;
+        opacity: 30%;
+    }
+
+    .largeimg {
+        position: absolute;
+        left: 20vw;
+        top: 35vh;
+        margin-bottom: 20px;
+    }
+
+    .largeimg img {
+        width: 60vw;
+        height: auto;
+    }
+
+    .smallimg{
+        position: absolute;
+        left: 2vw;
+        right: 0vw;
+        bottom: 10vh;
+        display: grid;
+        grid-template-columns: repeat(9,1fr);
+        gap: 20px;
+    }
+
+    .smallimg2{
+        position: absolute;
+        left: 2vw;
+        right: 0vw;
+        top: 4vh;
+        display: grid;
+        grid-template-columns: repeat(9,1fr);
+        gap: 50px;
+    }
+
+    .smallimg2 img{
+        width: 100%;
+        height: auto;
+        cursor: pointer;
+        opacity: 50%;
+    }
 }
